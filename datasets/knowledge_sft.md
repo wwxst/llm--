@@ -4,7 +4,7 @@
 
 来源：`knowledge_sft.jsonl`，每条为 `messages=[user, assistant]` 的双消息 Chat 格式。
 
-## KDG-001 · session_task_multi_client
+## 第 1 条
 
 ### 用户
 
@@ -26,7 +26,7 @@
 
 ---
 
-## KDG-002 · kernel_client_control_direction
+## 第 2 条
 
 ### 用户
 
@@ -48,7 +48,7 @@
 
 ---
 
-## KDG-003 · auto_memory_design_review
+## 第 3 条
 
 ### 用户
 
@@ -71,7 +71,7 @@
 
 ---
 
-## KDG-004 · auto_memory_spec_acceptance
+## 第 4 条
 
 ### 用户
 
@@ -94,7 +94,7 @@ Auto Memory Spec 已按上一轮意见修订：采用项目级记忆、临时请
 
 ---
 
-## KDG-005 · tool_system_scope_and_priorities
+## 第 5 条
 
 ### 用户
 
@@ -116,7 +116,7 @@ Auto Memory Spec 已按上一轮意见修订：采用项目级记忆、临时请
 
 ---
 
-## KDG-006 · unified_tool_execution_lifecycle
+## 第 6 条
 
 ### 用户
 

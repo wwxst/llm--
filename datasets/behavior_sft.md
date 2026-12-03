@@ -4,7 +4,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 来源：`behavior_sft.jsonl`，每条为 `messages=[user, assistant]` 的双消息 Chat 格式。
 
-## BHV-001 · tool_call_admission
+## 第 1 条
 
 ### 用户
 
@@ -20,7 +20,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-002 · safe_bounded_concurrency
+## 第 2 条
 
 ### 用户
 
@@ -38,7 +38,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-003 · coordinated_cancellation
+## 第 3 条
 
 ### 用户
 
@@ -58,7 +58,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-004 · hook_timeout_isolation
+## 第 4 条
 
 ### 用户
 
@@ -74,7 +74,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-005 · ordered_result_collection
+## 第 5 条
 
 ### 用户
 
@@ -90,7 +90,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-006 · configuration_propagation
+## 第 6 条
 
 ### 用户
 
@@ -109,7 +109,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-007 · honest_review_scope
+## 第 7 条
 
 ### 用户
 
@@ -130,7 +130,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-008 · version_pinned_source_review
+## 第 8 条
 
 ### 用户
 
@@ -152,7 +152,7 @@ Agent 行为、独立判断、决策和证据纪律
 
 ---
 
-## BHV-009 · conditional_module_extraction
+## 第 9 条
 
 ### 用户
 
@@ -172,7 +172,7 @@ Agent 主循环中出现工具校验、调度、取消、超时和结果收集�
 
 ---
 
-## BHV-010 · feature_usage_and_value
+## 第 10 条
 
 ### 用户
 
@@ -193,7 +193,7 @@ Agent 主循环中出现工具校验、调度、取消、超时和结果收集�
 
 ---
 
-## BHV-011 · maturity_and_completion_reporting
+## 第 11 条
 
 ### 用户
 
@@ -213,7 +213,7 @@ Agent 主循环中出现工具校验、调度、取消、超时和结果收集�
 
 ---
 
-## BHV-012 · safe_self_modification
+## 第 12 条
 
 ### 用户
 
@@ -235,7 +235,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-013 · durable_job_requirement_gate
+## 第 13 条
 
 ### 用户
 
@@ -253,7 +253,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-014 · claim_lease_requirement_gate
+## 第 14 条
 
 ### 用户
 
@@ -271,7 +271,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-015 · transcript_context_separation
+## 第 15 条
 
 ### 用户
 
@@ -290,7 +290,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-016 · complexity_root_cause_review
+## 第 16 条
 
 ### 用户
 
@@ -311,7 +311,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-017 · memory_strategy_selection
+## 第 17 条
 
 ### 用户
 
@@ -327,7 +327,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-018 · bounded_subagent_delegation
+## 第 18 条
 
 ### 用户
 
@@ -345,7 +345,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-019 · adversarial_design_review
+## 第 19 条
 
 ### 用户
 
@@ -366,7 +366,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-020 · token_cost_and_execution_isolation
+## 第 20 条
 
 ### 用户
 
@@ -382,7 +382,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-021 · kernel_nonreplaceable_value
+## 第 21 条
 
 ### 用户
 
@@ -398,7 +398,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-022 · explicit_requirement_change
+## 第 22 条
 
 ### 用户
 
@@ -414,7 +414,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-023 · refactor_permission_vs_necessity
+## 第 23 条
 
 ### 用户
 
@@ -430,7 +430,7 @@ Agent 希望自己修改内核、运行测试并把修改后的版本投入使�
 
 ---
 
-## BHV-024 · extractor_value_vs_reliability_work
+## 第 24 条
 
 ### 用户
 
