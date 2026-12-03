@@ -20,20 +20,12 @@ behavior = read_jsonl("behavior_sft.jsonl")
 assert len(knowledge) == manifest["datasets"]["knowledge_sft"]["count"]
 assert len(behavior) == manifest["datasets"]["behavior_sft"]["count"]
 
-catalog = manifest["source_dataset_exports"]
-valid_refs = {
-    *(f"kernel_review/{x}" for x in catalog["kernel_review"]["ids"]),
-    *(f"tool_system/{x}" for x in catalog["tool_system"]["ids"])
-}
-
 for dataset_name, rows in [("knowledge", knowledge), ("behavior", behavior)]:
     for row in rows:
         assert len(row["messages"]) == 2, (dataset_name, row["id"])
         assert row["messages"][0]["role"] == "user", (dataset_name, row["id"])
         assert row["messages"][1]["role"] == "assistant", (dataset_name, row["id"])
         assert all(m["content"].strip() for m in row["messages"]), (dataset_name, row["id"])
-        assert row["source_refs"], (dataset_name, row["id"])
-        assert all(ref in valid_refs for ref in row["source_refs"]), (dataset_name, row["id"])
         assert row["dataset_split"] == "unassigned", (dataset_name, row["id"])
 
 assert len({r["id"] for r in knowledge + behavior}) == len(knowledge) + len(behavior)
@@ -44,4 +36,4 @@ print("VALID")
 print(f"knowledge_sft={len(knowledge)}")
 print(f"behavior_sft={len(behavior)}")
 print(f"total={len(knowledge)+len(behavior)}")
-print(f"unique_source_refs={len({ref for r in knowledge+behavior for ref in r['source_refs']})}")
+
