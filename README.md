@@ -9,6 +9,8 @@
 | `datasets/knowledge_sft.jsonl` | 6 | 技术知识、架构理解、设计解释 |
 | `datasets/behavior_sft.jsonl` | 24 | Agent 行为、独立判断、决策和证据纪律 |
 
+两套数据各有对应的 `.md` 人读版本（`knowledge_sft.md`、`behavior_sft.md`），内容与 JSONL 一一对应，含 id、topic、质量标签、溯源和完整问答；训练只使用 JSONL。
+
 **总计：30 条精选 SFT 候选。**
 
 ## 统一格式
