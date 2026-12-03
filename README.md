@@ -50,4 +50,18 @@
 - 这是对话派生 SFT 种子集，不是 logits 蒸馏，也不是从零预训练语料。
 - 训练前必须另建独立评测题，验证模型行为是否真正改善。
 
+## 预览样本
+
+运行 `python tools/preview.py` 查看样本经对话模板渲染后的最终训练文本。
+
+```bash
+python tools/preview.py                        # 行为集第一条（ChatML 模板）
+python tools/preview.py knowledge              # 知识集第一条
+python tools/preview.py behavior BHV-005       # 指定 id
+python tools/preview.py behavior 5             # 指定序号
+python tools/preview.py behavior 5 --template llama3   # 切换模板（chatml / llama3 / deepseek）
+```
+
+预览会显示渲染后的完整文本和损失掩码标注，可以直接看到哪些元数据被丢弃、哪些内容参与训练。
+
 详细清洗记录见 `metadata/quality_report.md`。
