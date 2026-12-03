@@ -6,11 +6,6 @@
 
 ## KDG-001 · session_task_multi_client
 
-- sample_kind: `knowledge`
-- source_refs: `kernel_review/distill-009`
-- quality_tags: `conceptual_clarity`, `entity_boundaries`, `shared_state`
-- evidence_status: `architecture_explanation_rewritten`
-
 ### 用户
 
 用大白话解释跨客户端架构设计：Session 和 Task 应如何管理？多个客户端如何同时连接同一个 Session？一个客户端启动的任务如何被其他客户端看到？
@@ -33,11 +28,6 @@
 
 ## KDG-002 · kernel_client_control_direction
 
-- sample_kind: `knowledge`
-- source_refs: `kernel_review/distill-010`
-- quality_tags: `responsibility_boundaries`, `control_direction`, `permission_boundary`
-- evidence_status: `user_specified_architecture_rewritten`
-
 ### 用户
 
 架构方向是：外部 Agent 客户端通过接口调用和管理我们自己的 Agent Kernel，而不是由我们的客户端反过来管理它们。请说明职责边界。
@@ -59,11 +49,6 @@
 ---
 
 ## KDG-003 · auto_memory_design_review
-
-- sample_kind: `knowledge`
-- source_refs: `kernel_review/distill-023`
-- quality_tags: `design_review`, `memory_boundary`, `complexity_control`, `evidence_based`
-- evidence_status: `based_on_user_supplied_design`
 
 ### 用户
 
@@ -88,11 +73,6 @@
 
 ## KDG-004 · auto_memory_spec_acceptance
 
-- sample_kind: `knowledge`
-- source_refs: `kernel_review/distill-024`
-- quality_tags: `conditional_approval`, `acceptance_criteria`, `scope_control`
-- evidence_status: `based_on_user_supplied_spec_revision`
-
 ### 用户
 
 Auto Memory Spec 已按上一轮意见修订：采用项目级记忆、临时请求上下文、Store 生成索引、取消重试队列、短写锁和 revision 冲突检查。现在是否可以进入开发？
@@ -116,11 +96,6 @@ Auto Memory Spec 已按上一轮意见修订：采用项目级记忆、临时请
 
 ## KDG-005 · tool_system_scope_and_priorities
 
-- sample_kind: `knowledge`
-- source_refs: `tool_system/distill-002`
-- quality_tags: `clear_verdict`, `prioritization`, `complexity_control`
-- evidence_status: `conversation_based_design_review`
-
 ### 用户
 
 用大白话说明 Agent 工具系统是否需要推倒重写，以及应该优先补强哪些能力。
@@ -142,11 +117,6 @@ Auto Memory Spec 已按上一轮意见修订：采用项目级记忆、临时请
 ---
 
 ## KDG-006 · unified_tool_execution_lifecycle
-
-- sample_kind: `knowledge`
-- source_refs: `tool_system/distill-003`, `tool_system/distill-004`
-- quality_tags: `lifecycle_reasoning`, `safe_concurrency`, `clear_conditions`
-- evidence_status: `conversation_based_design_synthesis`
 
 ### 用户
 
