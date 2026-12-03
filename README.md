@@ -9,7 +9,7 @@
 | `datasets/knowledge_sft.jsonl` | 6 | 技术知识、架构理解、设计解释 |
 | `datasets/behavior_sft.jsonl` | 24 | Agent 行为、独立判断、决策和证据纪律 |
 
-两套数据各有对应的 `.md` 人读版本（`knowledge_sft.md`、`behavior_sft.md`），内容与 JSONL 一一对应，含 id、topic、质量标签、溯源和完整问答；训练只使用 JSONL。
+两套数据各有对应的 `.md` 人读版本（`knowledge_sft.md`、`behavior_sft.md`），内容与 JSONL 一一对应，含完整问答；训练只使用 JSONL。
 
 **总计：30 条精选 SFT 候选。**
 
@@ -22,7 +22,6 @@
   "id": "KDG-001",
   "topic": "session_task_multi_client",
   "sample_kind": "knowledge",
-  "source_refs": ["kernel_review/distill-009"],
   "messages": [
     {"role": "user", "content": "用户问题"},
     {"role": "assistant", "content": "高质量回答"}
@@ -48,7 +47,7 @@
 ## 使用前注意
 
 - 当前没有分配 train/validation/test。
-- 不要随机拆分相邻来源样本。
+
 - 这是对话派生 SFT 种子集，不是 logits 蒸馏，也不是从零预训练语料。
 - 训练前必须另建独立评测题，验证模型行为是否真正改善。
 
