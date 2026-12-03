@@ -27,7 +27,6 @@
     {"role": "assistant", "content": "高质量回答"}
   ],
   "quality_tags": ["conceptual_clarity"],
-  "evidence_status": "architecture_explanation_rewritten",
   "dataset_split": "unassigned"
 }
 ```
